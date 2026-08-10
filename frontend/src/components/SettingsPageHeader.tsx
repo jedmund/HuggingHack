@@ -4,7 +4,6 @@ import type { ReactNode } from 'react'
 interface SettingsPageHeaderProps {
   action?: ReactNode
   description: string
-  eyebrow: string
   icon: LucideIcon
   title: string
 }
@@ -12,7 +11,6 @@ interface SettingsPageHeaderProps {
 export function SettingsPageHeader({
   action,
   description,
-  eyebrow,
   icon: Icon,
   title,
 }: SettingsPageHeaderProps) {
@@ -22,7 +20,6 @@ export function SettingsPageHeader({
         <Icon size={22} />
       </span>
       <div>
-        <span className="eyebrow">{eyebrow}</span>
         <h1>{title}</h1>
         <p>{description}</p>
       </div>
