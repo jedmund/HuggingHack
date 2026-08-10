@@ -709,7 +709,6 @@ export function AccountAdmin({
   return (
     <article className="settings-content-page account-settings">
       <SettingsPageHeader
-        eyebrow="Access"
         icon={Users}
         title="Accounts"
         description="Manage your identity, credentials, and the people who can use this HuggingHack installation."

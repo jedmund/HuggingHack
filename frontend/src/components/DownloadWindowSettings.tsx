@@ -82,7 +82,6 @@ export function DownloadWindowSettings({ user, onToast }: DownloadWindowSettings
   return (
     <article className="settings-content-page download-window-settings">
       <SettingsPageHeader
-        eyebrow="Downloads"
         icon={CalendarClock}
         title="Download window"
         description="Choose when Hub transfers may use bandwidth and automatically pause outside that schedule."

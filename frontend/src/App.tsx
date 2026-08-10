@@ -940,7 +940,6 @@ function StorageSettings({ health }: { health: Health | null }) {
   return (
     <article className="settings-content-page">
       <SettingsPageHeader
-        eyebrow="System"
         icon={HardDrive}
         title="Storage"
         description={storageDescription}
@@ -1019,7 +1018,6 @@ function HuggingFaceSettings({ health }: { health: Health | null }) {
   return (
     <article className="settings-content-page">
       <SettingsPageHeader
-        eyebrow="Connections"
         icon={KeyRound}
         title="Hugging Face"
         description="Connect HuggingHack to private or gated repositories with a read-only access token."
@@ -1066,7 +1064,6 @@ function NetworkRuntimeSettings({ health }: { health: Health | null }) {
   return (
     <article className="settings-content-page">
       <SettingsPageHeader
-        eyebrow="Connections"
         icon={Server}
         title="Network runtimes"
         description="Review remote inference destinations and browser-independent API access."
@@ -1113,7 +1110,6 @@ function SecuritySettings() {
   return (
     <article className="settings-content-page">
       <SettingsPageHeader
-        eyebrow="Security"
         icon={ShieldAlert}
         title="Network safety"
         description="Understand HuggingHack's security boundary before exposing this installation beyond your local network."

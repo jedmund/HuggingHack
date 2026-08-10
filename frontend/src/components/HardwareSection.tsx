@@ -201,7 +201,6 @@ export function HardwareSection({ onToast }: { onToast: ToastHandler }) {
   return (
     <article className="settings-content-page hardware-settings">
       <SettingsPageHeader
-        eyebrow="Personal"
         icon={Cpu}
         title="My hardware"
         description="Describe the machines you run models on to compare GGUF and MLX weights with runtime headroom."
